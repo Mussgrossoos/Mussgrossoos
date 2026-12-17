@@ -1,8 +1,7 @@
-<div align="center">
-
-[![gonka.tech: Websites und eigene Software aus Kirtorf](assets/banner.svg)](https://gonka.tech)
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dunkel.svg">
+  <img src="assets/banner.svg" alt="gonka.tech: Websites und eigene Software aus Kirtorf">
+</picture>
 
 ```js
 import { Webdesign, Software } from "gonka.tech";
@@ -21,9 +20,9 @@ Ich baue Websites für Betriebe, Selbstständige und Vereine in Mittelhessen und
 
 <h3 align="center">Eigene Software</h3>
 
-[![Tachora: Archiv für Tachographen-Dateien, für macOS und Windows](assets/tachora.png)](https://github.com/Mussgrossoos/tachora-releases)
+[![Tachora: Archiv für Tachographen-Dateien, für macOS und Windows](assets/tachora.svg)](https://github.com/Mussgrossoos/tachora-releases)
 
-[![GridForge: Python-Bibliothek für formatierte Tabellen in der Konsole](assets/gridforge.png)](https://github.com/Mussgrossoos/PythonTables)
+[![GridForge: Python-Bibliothek für formatierte Tabellen in der Konsole](assets/gridforge.svg)](https://github.com/Mussgrossoos/PythonTables)
 
 
 ![](assets/trennlinie.svg)
