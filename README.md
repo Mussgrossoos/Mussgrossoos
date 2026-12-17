@@ -1,10 +1,8 @@
 <div align="center">
 
-[![gonka.tech: Websites und eigene Software aus Kirtorf](assets/banner.png)](https://gonka.tech)
+[![gonka.tech: Websites und eigene Software aus Kirtorf](assets/banner.svg)](https://gonka.tech)
 
 </div>
-
-<a href="https://gonka.tech"><img src="assets/zeichen.svg" alt="" align="right" width="250"></a>
 
 ```js
 import { Webdesign, Software } from "gonka.tech";
@@ -19,17 +17,32 @@ const christian = {
 
 Ich baue Websites für Betriebe, Selbstständige und Vereine in Mittelhessen und entwickle eigene Software.
 
-<br clear="both">
-
 ![](assets/trennlinie.svg)
 
-<h3 align="center">Projekte</h3>
+<h3 align="center">Eigene Software</h3>
 
 [![Tachora: Archiv für Tachographen-Dateien, für macOS und Windows](assets/tachora.png)](https://github.com/Mussgrossoos/tachora-releases)
 
 [![GridForge: Python-Bibliothek für formatierte Tabellen in der Konsole](assets/gridforge.png)](https://github.com/Mussgrossoos/PythonTables)
 
-[![gonka.tech: Referenzen aus dem Webdesign](assets/gonka-tech.png)](https://gonka.tech/referenzen/)
+
+![](assets/trennlinie.svg)
+
+<h3 align="center">Websites</h3>
+
+[![Websites, die ich gebaut habe: Handy-Ansichten aller Referenzen](assets/showcase.svg)](https://gonka.tech/referenzen/)
+
+[![Feuerwehr Kirtorf-Mitte](assets/ref-ffkirtorfmitte.webp)](https://ff-kirtorf-mitte.de)
+
+[![Barrel of Arts](assets/ref-barrelofarts.webp)](https://www.barrelofarts.de)
+
+[![Sabrinas Hair Affair](assets/ref-hairaffair.webp)](https://sabrinashairaffair.de/)
+
+[![Nightshift Art](assets/ref-nightshiftart.webp)](https://www.nightshiftart.de)
+
+[![Picturelles](assets/ref-picturelles.webp)](https://www.picturelles.de)
+
+<p align="center"><a href="https://gonka.tech/referenzen/">Alle Referenzen auf gonka.tech</a></p>
 
 ![](assets/trennlinie.svg)
 
@@ -43,8 +56,8 @@ Ich baue Websites für Betriebe, Selbstständige und Vereine in Mittelhessen und
 
 <h3 align="center">Kontakt</h3>
 
-<div align="center">
-
-[![Projekt anfragen](https://img.shields.io/badge/Projekt_anfragen-fe7d21?style=for-the-badge)](https://gonka.tech/kontakt/) [![Website](https://img.shields.io/badge/gonka.tech-4a4a4a?style=for-the-badge)](https://gonka.tech) [![Instagram](https://img.shields.io/badge/Instagram-4a4a4a?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gonka.tech/)
-
-</div>
+<p align="center">
+  <a href="https://gonka.tech/kontakt/"><img src="assets/knopf-anfragen.png" alt="Projekt anfragen" height="44"></a>
+  <a href="https://gonka.tech"><img src="assets/knopf-website.png" alt="gonka.tech" height="44"></a>
+  <a href="https://www.instagram.com/gonka.tech/"><img src="assets/knopf-instagram.png" alt="Instagram" height="44"></a>
+</p>
